@@ -1,0 +1,7 @@
+title: Дигитални запис података
+description: Материјали и информације о настави за школску 2026/27. годину
+theme: jekyll-theme-hacker
+
+exclude:
+  - README.md
+  - vendor
