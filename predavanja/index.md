@@ -14,4 +14,5 @@ title: Предавања
 - 1\. час — [Од битова до пиксела]({{ '/predavanja/slajdovi/dzp_01.pdf' | relative_url }})
 - 2\. час — [Текст, Unicode и формати података]({{ '/predavanja/slajdovi/dzp_02.pdf' | relative_url }})
 - 3\. и 4. час — [Визуелизација података и боје]({{ '/predavanja/slajdovi/dzp_blok_2_vizuelizacija_i_boje.pdf' | relative_url }})
+- 5\. и 6. час — [Векторска графика и 2д трансформације]({{ '/predavanja/slajdovi/dzp_blok_3_vektorska_grafika_i_2d_transformacije.pdf' | relative_url }})
 {:.lecture-list}
