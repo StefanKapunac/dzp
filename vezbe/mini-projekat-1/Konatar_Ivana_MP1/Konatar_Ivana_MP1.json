@@ -1,0 +1,168 @@
+{
+  "igra": "Little Farm",
+  "jezici": ["en", "sr-Latn", "sr-Cyrl"],
+  "tekstovi": {
+    "meni.naslov": {
+      "en": "Little Farm",
+      "sr-Latn": "Mala farma",
+      "sr-Cyrl": "Мала фарма"
+    },
+    "meni.zapocni": {
+      "en": "Start Game",
+      "sr-Latn": "Započni igru",
+      "sr-Cyrl": "Започни игру"
+    },
+    "meni.unesi_sifru": {
+      "en": "Enter Code",
+      "sr-Latn": "Unesi šifru",
+      "sr-Cyrl": "Унеси шифру"
+    },
+    "meni.podesavanja": {
+      "en": "Settings",
+      "sr-Latn": "Podešavanja",
+      "sr-Cyrl": "Подешавања"
+    },
+    "meni.pomoc": {
+      "en": "Help",
+      "sr-Latn": "Pomoć",
+      "sr-Cyrl": "Помоћ"
+    },
+    "meni.izadji": {
+      "en": "Quit",
+      "sr-Latn": "Izađi",
+      "sr-Cyrl": "Изађи"
+    },
+    "hud.nivo": {
+      "en": "Level",
+      "sr-Latn": "Nivo",
+      "sr-Cyrl": "Ниво"
+    },
+    "hud.novcici": {
+      "en": "Coins",
+      "sr-Latn": "Novčići",
+      "sr-Cyrl": "Новчићи"
+    },
+    "hud.energija": {
+      "en": "Energy",
+      "sr-Latn": "Energija",
+      "sr-Cyrl": "Енергија"
+    },
+    "hud.dan": {
+      "en": "Day",
+      "sr-Latn": "Dan",
+      "sr-Cyrl": "Дан"
+    },
+    "predmet.kanta": {
+      "en": "Watering Can",
+      "sr-Latn": "Kanta za zalivanje",
+      "sr-Cyrl": "Канта за заливање"
+    },
+    "predmet.lopata": {
+      "en": "Shovel",
+      "sr-Latn": "Lopata",
+      "sr-Cyrl": "Лопата"
+    },
+    "predmet.djubrivo": {
+      "en": "Fertilizer",
+      "sr-Latn": "Đubrivo",
+      "sr-Cyrl": "Ђубриво"
+    },
+    "predmet.korpa": {
+      "en": "Basket",
+      "sr-Latn": "Korpa",
+      "sr-Cyrl": "Корпа"
+    },
+    "predmet.kljuc": {
+      "en": "Barn Key",
+      "sr-Latn": "Ključ od ambara",
+      "sr-Cyrl": "Кључ од амбара"
+    },
+    "poruka.sifra": {
+      "en": "Your save code: {sifra}",
+      "sr-Latn": "Tvoja šifra: {sifra}",
+      "sr-Cyrl": "Твоја шифра: {sifra}"
+    },
+    "poruka.greska_sifra": {
+      "en": "Wrong code. Try again.",
+      "sr-Latn": "Pogrešna šifra. Pokušaj ponovo.",
+      "sr-Cyrl": "Погрешна шифра. Покушај поново."
+    },
+    "poruka.nivo": {
+      "en": "Level {n} unlocked!",
+      "sr-Latn": "Otključan je nivo {n}!",
+      "sr-Cyrl": "Откључан је ниво {n}!"
+    },
+    "poruka.novcici": {
+      "en": {
+        "one": "You have {n} coin.",
+        "other": "You have {n} coins."
+      },
+      "sr-Latn": {
+        "one": "Imaš {n} novčić.",
+        "few": "Imaš {n} novčića.",
+        "other": "Imaš {n} novčića."
+      },
+      "sr-Cyrl": {
+        "one": "Имаш {n} новчић.",
+        "few": "Имаш {n} новчића.",
+        "other": "Имаш {n} новчића."
+      }
+    },
+    "poruka.jagode": {
+      "en": {
+        "one": "You have {n} strawberry.",
+        "other": "You have {n} strawberries."
+      },
+      "sr-Latn": {
+        "one": "Imaš {n} jagodu.",
+        "few": "Imaš {n} jagode.",
+        "other": "Imaš {n} jagoda."
+      },
+      "sr-Cyrl": {
+        "one": "Имаш {n} јагоду.",
+        "few": "Имаш {n} јагоде.",
+        "other": "Имаш {n} јагода."
+      }
+    },
+    "dijalog.dobrodoslica": {
+      "en": "Welcome to \"Little Farm\"!",
+      "sr-Latn": "Dobrodošli na „Malu farmu“!",
+      "sr-Cyrl": "Добродошли на „Малу фарму“!"
+    },
+    "dijalog.zalivanje": {
+      "en": "The soil is dry. Use the watering can.",
+      "sr-Latn": "Zemlja je suva. Uzmi kantu za zalivanje.",
+      "sr-Cyrl": "Земља је сува. Узми канту за заливање."
+    },
+    "dijalog.jagode": {
+      "en": "Strawberries grow fastest in spring.",
+      "sr-Latn": "Jagode najbrže rastu u proleće.",
+      "sr-Cyrl": "Јагоде најбрже расту у пролеће."
+    },
+    "dijalog.prodaja": {
+      "en": "Sell the harvest and buy new seeds.",
+      "sr-Latn": "Prodaj žetvu i kupi novo seme.",
+      "sr-Cyrl": "Продај жетву и купи ново семе."
+    },
+    "dijalog.umor": {
+      "en": "You look tired. Go home and rest.",
+      "sr-Latn": "Izgledaš umorno. Idi kući i odmori se.",
+      "sr-Cyrl": "Изгледаш уморно. Иди кући и одмори се."
+    },
+    "dijalog.ambar": {
+      "en": "The barn is locked. Find the key!",
+      "sr-Latn": "Ambar je zaključan. Pronađi ključ!",
+      "sr-Cyrl": "Амбар је закључан. Пронађи кључ!"
+    },
+    "dijalog.komsija": {
+      "en": "The neighbour wants a basket of strawberries.",
+      "sr-Latn": "Komšija traži korpu jagoda.",
+      "sr-Cyrl": "Комшија тражи корпу јагода."
+    },
+    "dijalog.pohvala": {
+      "en": "Great job! Your farm is growing.",
+      "sr-Latn": "Bravo! Tvoja farma raste.",
+      "sr-Cyrl": "Браво! Твоја фарма расте."
+    }
+  }
+}

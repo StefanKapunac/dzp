@@ -1,0 +1,159 @@
+{
+  "meni.naslov": {
+    "en": "THE PARLIAMENT",
+    "sr-Latn": "NARODNA SKUPŠTINA",
+    "sr-Cyrl": "НАРОДНА СКУПШТИНА"
+  },
+  "meni.nova_sesija": {
+    "en": "Begin Session",
+    "sr-Latn": "Započni sednicu",
+    "sr-Cyrl": "Започни седницу"
+  },
+  "meni.nastavak": {
+    "en": "Resume Session",
+    "sr-Latn": "Nastavi sednicu",
+    "sr-Cyrl": "Настави седницу"
+  },
+  "meni.poslovnik": {
+    "en": "Rules of Procedure",
+    "sr-Latn": "Poslovnik",
+    "sr-Cyrl": "Пословник"
+  },
+  "meni.dnevni_red": {
+    "en": "Session Agenda",
+    "sr-Latn": "Dnevni red",
+    "sr-Cyrl": "Дневни ред"
+  },
+  "meni.izlaz": {
+    "en": "Leave Session",
+    "sr-Latn": "Napusti sednicu",
+    "sr-Cyrl": "Напусти седницу"
+  },
+  "hud.nivo": {
+    "en": "Level: {n}",
+    "sr-Latn": "Nivo: {n}",
+    "sr-Cyrl": "Ниво: {n}"
+  },
+  "hud.vreme_govor": {
+    "en": "Time: {n}",
+    "sr-Latn": "Vreme: {n}",
+    "sr-Cyrl": "Време: {n}"
+  },
+  "hud.nekretnine": {
+    "en": {
+      "one": "Property: {n}",
+      "other": "Properties: {n}"
+    },
+    "sr-Latn": {
+      "one": "Nekretnina: {n}",
+      "few": "Nekretnine: {n}",
+      "many": "Nekretnina: {n}"
+    },
+    "sr-Cyrl": {
+      "one": "Некретнина: {n}",
+      "few": "Некретнине: {n}",
+      "many": "Некретнина: {n}"
+    }
+  },
+  "hud.plata": {
+    "en": "Salary: {n},000 RSD",
+    "sr-Latn": "Plata: {n}.000 RSD",
+    "sr-Cyrl": "Плата: {n}.000 РСД"
+  },
+  "predmet.povreda_poslovnika": {
+    "en": "Breach Of Procedure",
+    "sr-Latn": "Povreda poslovnika",
+    "sr-Cyrl": "Повреда пословника"
+  },
+  "predmet.oduzeta_rec": {
+    "en": "Floor Revoked",
+    "sr-Latn": "Oduzeta reč",
+    "sr-Cyrl": "Одузета реч"
+  },
+  "predmet.napustanje_sednice": {
+    "en": "Session Walkout",
+    "sr-Latn": "Napuštanje sednice",
+    "sr-Cyrl": "Напуштање седнице"
+  },
+  "predmet.opomena": {
+    "en": "Formal Warning",
+    "sr-Latn": "Opomena",
+    "sr-Cyrl": "Опомена"
+  },
+  "poruka.isteklo_vreme": {
+    "en": "Time's up! Hope you said everything you wanted.",
+    "sr-Latn": "Vreme je isteklo! Nadamo se da ste rekli sve što ste želeli.",
+    "sr-Cyrl": "Време је истекло! Надамо се да сте рекли све што сте желели."
+  },
+  "poruka.opomena_umanjenje": {
+    "en": "Fined for disorderly conduct! Salary reduced by {n},000 RSD.",
+    "sr-Latn": "Dobili ste opomenu! Plata se umanjuje za {n}.000 RSD.",
+    "sr-Cyrl": "Добили сте опомену! Плата се умањује за {n}.000 РСД."
+  },
+  "poruka.gubitak_nekretnine": {
+    "en": {
+      "one": "Scandal exposed! You lost {n} property.",
+      "other": "Scandal exposed! You lost {n} properties."
+    },
+    "sr-Latn": {
+      "one": "Otkrivena je afera! Izgubili ste {n} nekretninu.",
+      "few": "Otkrivena je afera! Izgubili ste {n} nekretnine.",
+      "many": "Otkrivena je afera! Izgubili ste {n} nekretnina."
+    },
+    "sr-Cyrl": {
+      "one": "Откривена је афера! Изгубили сте {n} некретнину.",
+      "few": "Откривена је афера! Изгубили сте {n} некретнине.",
+      "many": "Откривена је афера! Изгубили сте {n} некретнина."
+    }
+  },
+  "poruka.povecanje_plate": {
+    "en": "Proposal adopted! Your salary increased by {n},000 RSD.",
+    "sr-Latn": "Predlog je usvojen! Plata vam je povećana za {n}.000 RSD.",
+    "sr-Cyrl": "Предлог је усвојен! Плата вам је повећана за {n}.000 РСД."
+  },
+  "poruka.pauza": {
+    "en": "Recess called! Enter this code to resume later: {sifra}",
+    "sr-Latn": "Određena je pauza! Unesite ovu šifru za nastavak: {sifra}",
+    "sr-Cyrl": "Одређена је пауза! Унесите следећу шифру за наставак: {sifra}"
+  },
+  "dijalog.predsednik_pocetak": {
+    "en": "Hello and welcome to today's Session!",
+    "sr-Latn": "Dobar dan i dobrodošli na današnju sednicu!",
+    "sr-Cyrl": "Добар дан и добродошли на данашњу седницу!"
+  },
+  "dijalog.predsednik_opomena": {
+    "en": "I will issue a \"warning\"!",
+    "sr-Latn": "Upozoravam Vas, izreći ću Vam \"opomenu\"!",
+    "sr-Cyrl": "Упозоравам Вас, изрећи ћу Вам \"опомену\"!"
+  },
+  "dijalog.oduzeta_rec": {
+    "en": "Your time is up and your right to speak is revoked.",
+    "sr-Latn": "Vaše vreme je isteklo i oduzima Vam se reč.",
+    "sr-Cyrl": "Ваше време је истекло и одузима Вам се реч."
+  },
+  "dijalog.predsednik_kraj": {
+    "en": "Today's session is adjourned. See you tomorrow at ten.",
+    "sr-Latn": "Današnja sednica je završena. Vidimo se sutra u deset.",
+    "sr-Cyrl": "Данашња седница је завршена. Видимо се сутра у десет."
+  },
+  "dijalog.replika": {
+    "en": "I request the floor for a reply!",
+    "sr-Latn": "Zahtevam repliku!",
+    "sr-Cyrl": "Захтевам реплику!"
+  },
+  "dijalog.nekretnine": {
+    "en": "Explain to the citizens how you acquired three luxury apartments on an MP salary!",
+    "sr-Latn": "Objasnite građanima odakle Vam tri luksuzna stana od poslaničke plate!",
+    "sr-Cyrl": "Објасните грађанима одакле Вам три луксузна стана од посланичке плате!"
+  },
+  "dijalog.druga_opomena": {
+    "en": "This is your second warning; one more word and you are removed from the session!",
+    "sr-Latn": "Ovo Vam je druga opomena; još jedna reč i bićete udaljeni sa sednice!",
+    "sr-Cyrl": "Ово Вам је друга опомена; још једна реч и бићете удаљени са седнице!"
+  },
+  "dijalog.izbacivanje": {
+    "en": "I am ordering your removal from the session!",
+    "sr-Latn": "Izričem Vam meru udaljenja sa sednice!",
+    "sr-Cyrl": "Изричем Вам меру удаљења са седнице!"
+  }
+}

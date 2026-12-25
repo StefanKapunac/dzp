@@ -1,0 +1,31 @@
+Pekara pod hrastom
+Otvori pekaru
+Podešavanja
+Jezik
+Zatvori pekaru
+Dan: {n}
+Zlatnici: {n}
+Zadovoljni gosti: {n}
+Zalihe: {n}
+Pita od jabuka
+Medeni kolač
+Orasnice
+Medenjaci
+Šumski hleb
+Šifra za nastavak: {sifra}
+Kasa je puna!
+Novi recept: {item.{it}.text.sr-Latn}!
+Nemaš dovoljno zlatnika.
+Ispekla si {n} pitu!
+Ispekla si {n} pite!
+Ispekla si {n} pita!
+Dobrodošli u "Pekaru pod hrastom"!
+Izvoli, tek je izašlo iz rerne.
+Hvala, dođi opet sutra!
+Žao mi je, još ne znam taj recept.
+Dobro jutro! Da li danas imaš pitu od jabuka?
+Mmm, miriše baš kao jesen u šumi!
+Ja bih nešto sa puno meda. Puno, puno meda.
+Ovo je najbolji kolač koji sam ikad probao!
+Da li je moje noćno pecivo spremno?
+Žurim, žurim! Daj mi bilo šta sa šargarepom!

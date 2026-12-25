@@ -1,0 +1,186 @@
+{
+  "igra": "NEONKA",
+  "jezici": [
+    "en",
+    "sr-Latn",
+    "sr-Cyrl"
+  ],
+  "mnozina": {
+    "en": "one: n = 1; other: sve ostalo",
+    "sr": "one: n se završava na 1, osim 11; few: završava se na 2, 3, 4, osim 12–14; other: sve ostalo"
+  },
+  "tekstovi": {
+    "meni.naslov": {
+      "en": "NEONKA",
+      "sr-Latn": "NEONKA",
+      "sr-Cyrl": "НЕОНКА"
+    },
+    "meni.nova_igra": {
+      "en": "New Game",
+      "sr-Latn": "Nova igra",
+      "sr-Cyrl": "Нова игра"
+    },
+    "meni.nastavi": {
+      "en": "Continue",
+      "sr-Latn": "Nastavi",
+      "sr-Cyrl": "Настави"
+    },
+    "meni.unesi_kljuc": {
+      "en": "Enter Neuro-Key",
+      "sr-Latn": "Unesi neuro-ključ",
+      "sr-Cyrl": "Унеси неуро-кључ"
+    },
+    "meni.podesavanja": {
+      "en": "Settings",
+      "sr-Latn": "Podešavanja",
+      "sr-Cyrl": "Подешавања"
+    },
+    "meni.izlaz": {
+      "en": "Quit",
+      "sr-Latn": "Izađi iz igre",
+      "sr-Cyrl": "Изађи из игре"
+    },
+    "hud.sektor": {
+      "en": "Sector {n}",
+      "sr-Latn": "Sektor {n}",
+      "sr-Cyrl": "Сектор {n}"
+    },
+    "hud.klonovi": {
+      "en": "Clones",
+      "sr-Latn": "Klonovi",
+      "sr-Cyrl": "Клонови"
+    },
+    "hud.implanti": {
+      "en": "Implants",
+      "sr-Latn": "Implanti",
+      "sr-Cyrl": "Импланти"
+    },
+    "hud.kredi": {
+      "en": "Creds",
+      "sr-Latn": "Kredi",
+      "sr-Cyrl": "Креди"
+    },
+    "hud.potera": {
+      "en": "Heat",
+      "sr-Latn": "Potera",
+      "sr-Cyrl": "Потера"
+    },
+    "predmet.cip_1": {
+      "en": "Chip 1 · Neuro-Hack",
+      "sr-Latn": "Čip 1 · Neuro-hak",
+      "sr-Cyrl": "Чип 1 · Неуро-хак"
+    },
+    "predmet.cip_2": {
+      "en": "Chip 2 · Optical Camo",
+      "sr-Latn": "Čip 2 · Optička kamuflaža",
+      "sr-Cyrl": "Чип 2 · Оптичка камуфлажа"
+    },
+    "predmet.cip_3": {
+      "en": "Chip 3 · Chrono Reflex",
+      "sr-Latn": "Čip 3 · Hrono-refleks",
+      "sr-Cyrl": "Чип 3 · Хроно-рефлекс"
+    },
+    "predmet.cip_4": {
+      "en": "Chip 4 · Monowire",
+      "sr-Latn": "Čip 4 · Monofilamentna nit",
+      "sr-Cyrl": "Чип 4 · Монофиламентна нит"
+    },
+    "predmet.cip_5": {
+      "en": "Chip 5 · Drone Swarm",
+      "sr-Latn": "Čip 5 · Dron-roj",
+      "sr-Cyrl": "Чип 5 · Дрон-рој"
+    },
+    "predmet.cip_6": {
+      "en": "Chip 6 · Grav Boots",
+      "sr-Latn": "Čip 6 · Gravi-čizme",
+      "sr-Cyrl": "Чип 6 · Грави-чизме"
+    },
+    "poruka.neuro_kljuc": {
+      "en": "Neuro-key: {sifra}. Write it down before you disconnect.",
+      "sr-Latn": "Neuro-ključ: {sifra}. Zapiši ga pre nego što se isključiš.",
+      "sr-Cyrl": "Неуро-кључ: {sifra}. Запиши га пре него што се искључиш."
+    },
+    "poruka.greska_prepisa": {
+      "en": "TRANSCRIPTION ERROR: the check rune does not match.",
+      "sr-Latn": "GREŠKA PREPISA: kontrolna runa se ne poklapa.",
+      "sr-Cyrl": "ГРЕШКА ПРЕПИСА: контролна руна се не поклапа."
+    },
+    "poruka.neispravan_kljuc": {
+      "en": "INVALID NEURO-KEY",
+      "sr-Latn": "NEISPRAVAN NEURO-KLJUČ",
+      "sr-Cyrl": "НЕИСПРАВАН НЕУРО-КЉУЧ"
+    },
+    "poruka.cip_pun": {
+      "en": "CREDIT CHIP FULL",
+      "sr-Latn": "KREDITNI ČIP PUN",
+      "sr-Cyrl": "КРЕДИТНИ ЧИП ПУН"
+    },
+    "poruka.sektor_otkljucan": {
+      "en": "Sector {n} unlocked",
+      "sr-Latn": "Sektor {n} je otključan",
+      "sr-Cyrl": "Сектор {n} је откључан"
+    },
+    "poruka.klonovi": {
+      "en": {
+        "one": "{n} clone left",
+        "other": "{n} clones left"
+      },
+      "sr-Latn": {
+        "one": "Preostao je {n} klon",
+        "few": "Preostala su {n} klona",
+        "other": "Preostalo je {n} klonova"
+      },
+      "sr-Cyrl": {
+        "one": "Преостао је {n} клон",
+        "few": "Преостала су {n} клона",
+        "other": "Преостало је {n} клонова"
+      }
+    },
+    "poruka.kamuflaza": {
+      "en": {
+        "one": "Camo active: {n} second left",
+        "other": "Camo active: {n} seconds left"
+      },
+      "sr-Latn": {
+        "one": "Kamuflaža traje još {n} sekundu",
+        "few": "Kamuflaža traje još {n} sekunde",
+        "other": "Kamuflaža traje još {n} sekundi"
+      },
+      "sr-Cyrl": {
+        "one": "Камуфлажа траје још {n} секунду",
+        "few": "Камуфлажа траје још {n} секунде",
+        "other": "Камуфлажа траје још {n} секунди"
+      }
+    },
+    "dijalog.dispecer_1": {
+      "en": "Kiyomi, the package must reach Sector 16 before dawn.",
+      "sr-Latn": "Kijomi, paket mora da stigne u Sektor 16 pre zore.",
+      "sr-Cyrl": "Кијоми, пакет мора да стигне у Сектор 16 пре зоре."
+    },
+    "dijalog.dispecer_2": {
+      "en": "The corporate police call you \"the Ghost\". Don't prove them right.",
+      "sr-Latn": "Korporativna policija te zove „Duh“. Nemoj da im daš za pravo.",
+      "sr-Cyrl": "Корпоративна полиција те зове „Дух“. Немој да им даш за право."
+    },
+    "dijalog.trgovac": {
+      "en": "New chip? Fifty creds and I'll install it. No questions asked.",
+      "sr-Latn": "Novi čip? Pedeset kredi i ugrađujem ga. Bez pitanja.",
+      "sr-Cyrl": "Нови чип? Педесет креди и уграђујем га. Без питања."
+    },
+    "dijalog.hakerka": {
+      "en": "Every lock in this city is just a password someone forgot to change.",
+      "sr-Latn": "Svaka brava u ovom gradu je samo lozinka koju je neko zaboravio da promeni.",
+      "sr-Cyrl": "Свака брава у овом граду је само лозинка коју је неко заборавио да промени."
+    },
+    "dijalog.klon": {
+      "en": "New body, same debt. Welcome back, Kiyomi.",
+      "sr-Latn": "Novo telo, isti dug. Dobrodošla nazad, Kijomi.",
+      "sr-Cyrl": "Ново тело, исти дуг. Добродошла назад, Кијоми."
+    },
+    "dijalog.terminal": {
+      "en": "Connection lost. Transferring consciousness to a backup clone…",
+      "sr-Latn": "Veza je prekinuta. Svest se prebacuje u rezervnog klona…",
+      "sr-Cyrl": "Веза је прекинута. Свест се пребацује у резервног клона…"
+    }
+  }
+}

@@ -1,0 +1,182 @@
+{
+    "encoding": ["en", "sr-Latn", "sr-Cyrl"],
+"menu.title": {
+    "en": "Scarlet: The Last Curtain",
+    "sr-Latn": "Scarlet: Poslednja zavesa",
+    "sr-Cyrl": "Скарлет: Последња завеса"
+  },
+  "menu.start": {
+    "en": "Start game",
+    "sr-Latn": "Započni igru",
+    "sr-Cyrl": "Започни игру"
+  },
+  "menu.continue": {
+    "en": "Continue",
+    "sr-Latn": "Nastavi",
+    "sr-Cyrl": "Настави"
+  },
+  "menu.settings": {
+    "en": "Settings",
+    "sr-Latn": "Podešavanja",
+    "sr-Cyrl": "Подешавања"
+  },
+  "menu.language": {
+    "en": "Language",
+    "sr-Latn": "Jezik",
+    "sr-Cyrl": "Језик"
+  },
+  "menu.exit": {
+    "en": "Exit game",
+    "sr-Latn": "Izađi iz igre",
+    "sr-Cyrl": "Изађи из игре"
+  },
+  "hud.level": {
+    "en": "Level",
+    "sr-Latn": "Nivo",
+    "sr-Cyrl": "Ниво"
+  },
+  "hud.lives": {
+    "en": {
+      "one": "{n} life",
+      "other": "{n} lives"
+    },
+    "sr-Latn": {
+      "one": "{n} život",
+      "few": "{n} života",
+      "other": "{n} života"
+    },
+    "sr-Cyrl": {
+      "one": "{n} живот",
+      "few": "{n} живота",
+      "other": "{n} живота"
+    }
+  },
+  "hud.crystals": {
+    "en": {
+      "one": "{n} crystal",
+      "other": "{n} crystals"
+    },
+    "sr-Latn": {
+      "one": "{n} kristal",
+      "few": "{n} kristala",
+      "other": "{n} kristala"
+    },
+    "sr-Cyrl": {
+      "one": "{n} кристал",
+      "few": "{n} кристала",
+      "other": "{n} кристала"
+    }
+  },
+  "hud.potions": {
+    "en": {
+      "one": "{n} potion",
+      "other": "{n} potions"
+    },
+    "sr-Latn": {
+      "one": "{n} napitak",
+      "few": "{n} napitka",
+      "other": "{n} napitaka"
+    },
+    "sr-Cyrl": {
+      "one": "{n} напитак",
+      "few": "{n} напитка",
+      "other": "{n} напитака"
+    }
+  },
+  "item.wand": {
+    "en": "Magic wand",
+    "sr-Latn": "Čarobni štapić",
+    "sr-Cyrl": "Чаробни штапић"
+  },
+  "item.cloak": {
+    "en": "Invisibility cloak",
+    "sr-Latn": "Plašt nevidljivosti",
+    "sr-Cyrl": "Плашт невидљивости"
+  },
+  "item.seal_mirror": {
+    "en": "Mirror seal",
+    "sr-Latn": "Pečat ogledala",
+    "sr-Cyrl": "Печат огледала"
+  },
+  "item.seal_forest": {
+    "en": "Forest seal",
+    "sr-Latn": "Pečat šume",
+    "sr-Cyrl": "Печат шуме"
+  },
+  "item.seal_flame": {
+    "en": "Flame seal",
+    "sr-Latn": "Pečat plamena",
+    "sr-Cyrl": "Печат пламена"
+  },
+  "item.seal_shadow": {
+    "en": "Shadow seal",
+    "sr-Latn": "Pečat senke",
+    "sr-Cyrl": "Печат сенке"
+  },
+  "message.save_code": {
+    "en": "Your save code is: {sifra}",
+    "sr-Latn": "Tvoja šifra za čuvanje igre je: {sifra}",
+    "sr-Cyrl": "Твоја шифра за чување игре је: {sifra}"
+  },
+  "message.game_over": {
+    "en": "Game over! Try again.",
+    "sr-Latn": "Kraj igre! Pokušaj ponovo.",
+    "sr-Cyrl": "Крај игре! Покушај поново."
+  },
+  "message.sister_saved": {
+    "en": "You have rescued your sister!",
+    "sr-Latn": "Spasila si svoju sestru!",
+    "sr-Cyrl": "Спасила си своју сестру!"
+  },
+  "message.seals_needed": {
+    "en": "Find all four seals to open the Final Curtain.",
+    "sr-Latn": "Pronađi sva četiri pečata da otvoriš Poslednju zavesu.",
+    "sr-Cyrl": "Пронађи сва четири печата да отвориш Последњу завесу."
+  },
+  "message.crystals_count": {
+    "en": {
+      "one": "You collected {n} crystal.",
+      "other": "You collected {n} crystals."
+    },
+    "sr-Latn": {
+      "one": "Sakupila si {n} kristal.",
+      "few": "Sakupila si {n} kristala.",
+      "other": "Sakupila si {n} kristala."
+    },
+    "sr-Cyrl": {
+      "one": "Сакупила си {n} кристал.",
+      "few": "Сакупила си {n} кристала.",
+      "other": "Сакупила си {n} кристала."
+    }
+  },
+  "dialogue.sister_1": {
+    "en": "Scarlet, where are you? I am scared!",
+    "sr-Latn": "Scarlet, gde si? Plašim se!",
+    "sr-Cyrl": "Скарлет, где си? Плашим се!"
+  },
+  "dialogue.scarlet_1": {
+    "en": "Do not worry. I will find you!",
+    "sr-Latn": "Ne brini. Pronaći ću te!",
+    "sr-Cyrl": "Не брини. Пронаћи ћу те!"
+  },
+  "dialogue.magician_1": {
+    "en": "You will never pass the Mirror Maze.",
+    "sr-Latn": "Nikada nećeš proći kroz Lavirint ogledala.",
+    "sr-Cyrl": "Никада нећеш проћи кроз Лавиринт огледала."
+  },
+  "dialogue.guardian_1": {
+    "en": "The guardian says: \"Turn back!\"",
+    "sr-Latn": "Čuvar kaže: \"Vrati se!\"",
+    "sr-Cyrl": "Чувар каже: \"Врати се!\""
+  },
+  "dialogue.scarlet_2": {
+    "en": "I have found the seals. The final door is open!",
+    "sr-Latn": "Pronašla sam pečate. Završna vrata su otvorena!",
+    "sr-Cyrl": "Пронашла сам печате. Завршна врата су отворена!"
+  },
+  "dialogue.magician_2": {
+    "en": "This is not the end, Scarlet!",
+    "sr-Latn": "Ovo nije kraj, Scarlet!",
+    "sr-Cyrl": "Ово није крај, Скарлет!"
+  }
+}

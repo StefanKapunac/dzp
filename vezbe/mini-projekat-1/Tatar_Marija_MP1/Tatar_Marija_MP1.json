@@ -1,0 +1,155 @@
+{
+  "jezici": [
+    "en",
+    "sr-Latn",
+    "sr-Cyrl"
+  ],
+  "tekstovi": {
+    "meni.naslov": {
+      "en": "Tulips vs. Bulldozers",
+      "sr-Latn": "Lale protiv bagera",
+      "sr-Cyrl": "Лале против багера"
+    },
+    "meni.nova_igra": {
+      "en": "New Game",
+      "sr-Latn": "Nova igra",
+      "sr-Cyrl": "Нова игра"
+    },
+    "meni.sacuvaj": {
+      "en": "Save",
+      "sr-Latn": "Sačuvaj",
+      "sr-Cyrl": "Сачувај"
+    },
+    "meni.podesavanja": {
+      "en": "Settings",
+      "sr-Latn": "Podešavanja",
+      "sr-Cyrl": "Подешавања"
+    },
+    "meni.izlaz": {
+      "en": "Exit",
+      "sr-Latn": "Izlaz",
+      "sr-Cyrl": "Излаз"
+    },
+    "hud.zivoti": {
+      "en": "Lives",
+      "sr-Latn": "Životi",
+      "sr-Cyrl": "Животи"
+    },
+    "hud.ozelenjen_grad": {
+      "en": "City Greened",
+      "sr-Latn": "Ozelenjen grad",
+      "sr-Cyrl": "Озелењен град"
+    },
+    "hud.nivo": {
+      "en": "Level",
+      "sr-Latn": "Nivo",
+      "sr-Cyrl": "Ниво"
+    },
+    "hud.semenke": {
+      "en": "Seeds",
+      "sr-Latn": "Semenke",
+      "sr-Cyrl": "Семенке"
+    },
+    "predmet.makaze": {
+      "en": "Garden Shears",
+      "sr-Latn": "Baštenske makaze",
+      "sr-Cyrl": "Баштенске маказе"
+    },
+    "predmet.korpa": {
+      "en": "Back Basket",
+      "sr-Latn": "Korpa za leđa",
+      "sr-Cyrl": "Корпа за леђа"
+    },
+    "predmet.seme_lale": {
+      "en": "Tulip Seeds",
+      "sr-Latn": "Seme lale",
+      "sr-Cyrl": "Семе лале"
+    },
+    "predmet.seme_suncokreta": {
+      "en": "Sunflower Seeds",
+      "sr-Latn": "Seme suncokreta",
+      "sr-Cyrl": "Семе сунцокрета"
+    },
+    "predmet.seme_bulke": {
+      "en": "Poppy Seeds",
+      "sr-Latn": "Seme bulke",
+      "sr-Cyrl": "Семе булке"
+    },
+    "predmet.kanta": {
+      "en": "Watering Can",
+      "sr-Latn": "Kanta za zalivanje",
+      "sr-Cyrl": "Канта за заливање"
+    },
+    "poruka.bager": {
+      "en": "Watch out, a bulldozer is coming!",
+      "sr-Latn": "Pazi, približava se bager!",
+      "sr-Cyrl": "Пази, приближава се багер!"
+    },
+    "poruka.drvo": {
+      "en": "They knocked down the tree you planted!",
+      "sr-Latn": "Srušili su drvo koje si posadila!",
+      "sr-Cyrl": "Срушили су дрво које си посадила!"
+    },
+    "poruka.cvetovi": {
+      "en": {
+        "one": "You planted {n} flower.",
+        "other": "You planted {n} flowers."
+      },
+      "sr-Latn": {
+        "one": "Posadila si {n} cvet.",
+        "few": "Posadila si {n} cveta.",
+        "other": "Posadila si {n} cvetova."
+      },
+      "sr-Cyrl": {
+        "one": "Посадила си {n} цвет.",
+        "few": "Посадила си {n} цвета.",
+        "other": "Посадила си {n} цветова."
+      }
+    },
+    "poruka.sifra": {
+      "en": "Your code is {sifra}",
+      "sr-Latn": "Tvoja šifra je {sifra}",
+      "sr-Cyrl": "Твоја шифра је {sifra}"
+    },
+    "dijalog.investitor_1": {
+      "en": "What are you doing on my construction site?",
+      "sr-Latn": "Šta ti radiš na mom gradilištu?",
+      "sr-Cyrl": "Шта ти радиш на мом градилишту?"
+    },
+    "dijalog.cvecarka_1": {
+      "en": "I'm trying to save the city from villains like you!",
+      "sr-Latn": "Pokušavam da spasim grad od zlotvora kao što si ti!",
+      "sr-Cyrl": "Покушавам да спасим град од злотвора као што си ти!"
+    },
+    "dijalog.investitor_2": {
+      "en": "Salvation is this ten-story beauty! \"Beton Residence\": two bathrooms in every apartment, a walk-in closet and a view of the neighbor's wall!",
+      "sr-Latn": "Spas je ova lepotica od deset spratova! \"Beton Residence\": u svakom stanu dva kupatila, vokin klozet i pogled na susedov zid!",
+      "sr-Cyrl": "Спас је ова лепотица од десет спратова! \"Бетон Резиденс\": у сваком стану два купатила, вокин клозет и поглед на суседов зид!"
+    },
+    "dijalog.cvecarka_2": {
+      "en": "No normal person will buy that! There isn't a single park within two kilometers. This is all the nature we have left, without it we'll have nothing to breathe!",
+      "sr-Latn": "To niko normalan neće da kupi! U krugu od dva kilometra nema nijednog parka. Ovo je sve što nam je ostalo od prirode, bez ovoga nećemo imati šta da dišemo!",
+      "sr-Cyrl": "То нико нормалан неће да купи! У кругу од два километра нема ниједног парка. Ово је све што нам је остало од природе, без овога нећемо имати шта да дишемо!"
+    },
+    "dijalog.investitor_3": {
+      "en": "Oh come on, get lost, you lunatic!",
+      "sr-Latn": "Ajde bre, beži tamo, ludačo!",
+      "sr-Cyrl": "Ајде бре, бежи тамо, лудачо!"
+    },
+    "dijalog.cvecarka_3": {
+      "en": "You're the one who can leave, and take these contraptions with you!",
+      "sr-Latn": "Možeš samo ti da odeš odavde i da poneseš ove svoje skalamerije!",
+      "sr-Cyrl": "Можеш само ти да одеш одавде и да понесеш ове своје скаламерије!"
+    },
+    "dijalog.investitor_pobeda": {
+      "en": "Tulips are pretty, but parking is forever!",
+      "sr-Latn": "Lale su lepe, ali parking je večan!",
+      "sr-Cyrl": "Лале су лепе, али паркинг је вечан!"
+    },
+    "dijalog.investitor_poraz": {
+      "en": "I give up! I'm allergic to pollen... and to defeat!",
+      "sr-Latn": "Povlačim se! Alergičan sam na polen... i na poraz!",
+      "sr-Cyrl": "Повлачим се! Алергичан сам на полен... и на пораз!"
+    }
+  }
+}

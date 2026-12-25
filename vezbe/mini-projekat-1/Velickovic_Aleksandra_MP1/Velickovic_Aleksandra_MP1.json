@@ -1,0 +1,148 @@
+{
+  "languages": [
+    "en",
+    "sr-Latn",
+    "sr-Cyrl"
+  ],
+  "meni.naslov_igre": {
+    "en": "Mile 99: No Vacancy",
+    "sr-Latn": "Mile 99: Poslednja soba",
+    "sr-Cyrl": "Миле 99: Последња соба"
+  },
+  "meni.nova_igra": {
+    "en": "New Game",
+    "sr-Latn": "Nova igra",
+    "sr-Cyrl": "Нова игра"
+  },
+  "meni.podesavanja": {
+    "en": "Settings",
+    "sr-Latn": "Podešavanja",
+    "sr-Cyrl": "Подешавања"
+  },
+  "meni.ucitaj_igru": {
+    "en": "Load Game",
+    "sr-Latn": "Učitaj igru",
+    "sr-Cyrl": "Учитај игру"
+  },
+  "meni.izlaz": {
+    "en": "Exit",
+    "sr-Latn": "Izlaz",
+    "sr-Cyrl": "Излаз"
+  },
+  "hud.broj_sobe": {
+    "en": "Room {n}",
+    "sr-Latn": "Soba {n}",
+    "sr-Cyrl": "Соба {n}"
+  },
+  "hud.zdravlje": {
+    "en": "Health",
+    "sr-Latn": "Zdravlje",
+    "sr-Cyrl": "Здравље"
+  },
+  "hud.baterije": {
+    "en": {
+      "one": "{n} battery",
+      "other": "{n} batteries"
+    },
+    "sr-Latn": {
+      "one": "{n} baterija",
+      "few": "{n} baterije",
+      "other": "{n} baterija"
+    },
+    "sr-Cyrl": {
+      "one": "{n} батерија",
+      "few": "{n} батерије",
+      "other": "{n} батерија"
+    }
+  },
+  "hud.lampa": {
+    "en": "Flashlight",
+    "sr-Latn": "Baterijska lampa",
+    "sr-Cyrl": "Батеријска лампа"
+  },
+  "hud.inventar": {
+    "en": "Inventory",
+    "sr-Latn": "Inventar",
+    "sr-Cyrl": "Инвентар"
+  },
+  "predmet.kljuc": {
+    "en": "Key",
+    "sr-Latn": "Ključ",
+    "sr-Cyrl": "Кључ"
+  },
+  "predmet.mapa_motela": {
+    "en": "Motel Map",
+    "sr-Latn": "Mapa motela",
+    "sr-Cyrl": "Мапа мотела"
+  },
+  "predmet.dnevnik": {
+    "en": "Diary",
+    "sr-Latn": "Dnevnik",
+    "sr-Cyrl": "Дневник"
+  },
+  "predmet.lampa": {
+    "en": "Flashlight",
+    "sr-Latn": "Baterijska lampa",
+    "sr-Cyrl": "Батеријска лампа"
+  },
+  "predmet.baterija": {
+    "en": "Battery",
+    "sr-Latn": "Baterija",
+    "sr-Cyrl": "Батерија"
+  },
+  "predmet.kljuc_glavnog_ulaza": {
+    "en": "Main Entrance Key",
+    "sr-Latn": "Ključ glavnog ulaza",
+    "sr-Cyrl": "Кључ главног улаза"
+  },
+  "poruka.pronadjen_kljuc": {
+    "en": "Key found!",
+    "sr-Latn": "Ključ je pronađen!",
+    "sr-Cyrl": "Кључ је пронађен!"
+  },
+  "poruka.lampa_se_ugasila": {
+    "en": "The flashlight goes out!",
+    "sr-Latn": "Baterijska lampa se ugasila!",
+    "sr-Cyrl": "Батеријска лампа се угасила!"
+  },
+  "poruka.sifra_cuvanja": {
+    "en": "Save code: {sifra}",
+    "sr-Latn": "Kod za čuvanje: {sifra}",
+    "sr-Cyrl": "Код за чување: {sifra}"
+  },
+  "dijalog.1": {
+    "en": "Why is it so quiet? I can hear ringing in my ears.",
+    "sr-Latn": "Zašto je ovde toliko tiho? Čujem zujanje u ušima.",
+    "sr-Cyrl": "Зашто је овде толико тихо? Чујем зујање у ушима."
+  },
+  "dijalog.2": {
+    "en": "The light... It's flickering. I need to find new batteries.",
+    "sr-Latn": "Svetlo... Treperi. Moram da pronađem nove baterije.",
+    "sr-Cyrl": "Светло... Трепери. Морам да пронађем нове батерије."
+  },
+  "dijalog.3": {
+    "en": "A key! Maybe it opens the next room.",
+    "sr-Latn": "Ključ! Možda otključava sledeću sobu.",
+    "sr-Cyrl": "Кључ! Можда откључава следећу собу."
+  },
+  "dijalog.4": {
+    "en": "I keep hearing footsteps, but no one is there.",
+    "sr-Latn": "Stalno čujem korake, ali nikoga nema.",
+    "sr-Cyrl": "Стално чујем кораке, али никога нема."
+  },
+  "dijalog.5": {
+    "en": "How long have I been here? These rooms are starting to look the same.",
+    "sr-Latn": "Koliko dugo sam već ovde? Ove sobe počinju da izgledaju isto.",
+    "sr-Cyrl": "Колико дуго сам већ овде? Ове собе почињу да изгледају исто."
+  },
+  "dijalog.6": {
+    "en": "I have to get out. I don't know how much longer I can take this silence.",
+    "sr-Latn": "Moram da izađem odavde. Ne znam koliko još mogu da izdržim ovu tišinu.",
+    "sr-Cyrl": "Морам да изађем одавде. Не знам колико још могу да издржим ову тишину."
+  },
+  "dijalog.7": {
+    "en": "The sign says: \"No Vacancy.\"",
+    "sr-Latn": "Na znaku piše: \"Nema slobodnih soba.\"",
+    "sr-Cyrl": "На знаку пише: \"Нема слободних соба.\""
+  }
+}

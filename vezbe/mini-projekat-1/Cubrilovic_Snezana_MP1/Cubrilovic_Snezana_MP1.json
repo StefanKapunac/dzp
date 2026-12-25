@@ -1,0 +1,171 @@
+{
+	"encoding": ["en", "sr-Latn", "sr-Cyrl"],
+	"title": {
+		"en": "The Bakery Under the Oak",
+		"sr-Latn": "Pekara pod hrastom",
+		"sr-Cyrl": "Пекара под храстом"
+	},
+	"menu": {
+		"button.start.text": {
+			"en": "Open the bakery",
+			"sr-Latn": "Otvori pekaru",
+			"sr-Cyrl": "Отвори пекару"
+		},
+		"button.start.img": {
+			"url": false
+		},
+		"button.settings.text": {
+			"en": "Settings",
+			"sr-Latn": "Podešavanja",
+			"sr-Cyrl": "Подешавања"
+		},
+		"button.language.text": {
+			"en": "Language",
+			"sr-Latn": "Jezik",
+			"sr-Cyrl": "Језик"
+		},
+		"button.exit.text": {
+			"en": "Close the bakery",
+			"sr-Latn": "Zatvori pekaru",
+			"sr-Cyrl": "Затвори пекару"
+		}
+	},
+	"hud": {
+		"day": {
+			"en": "Day: {n}",
+			"sr-Latn": "Dan: {n}",
+			"sr-Cyrl": "Дан: {n}"
+		},
+		"gold": {
+			"en": "Gold: {n}",
+			"sr-Latn": "Zlatnici: {n}",
+			"sr-Cyrl": "Златници: {n}"
+		},
+		"guests": {
+			"en": "Happy guests: {n}",
+			"sr-Latn": "Zadovoljni gosti: {n}",
+			"sr-Cyrl": "Задовољни гости: {n}"
+		},
+		"supplies": {
+			"en": "Supplies: {n}",
+			"sr-Latn": "Zalihe: {n}",
+			"sr-Cyrl": "Залихе: {n}"
+		}
+	},
+	"item": ["apple_pie", "honey_cake", "walnut_cookies", "gingerbread_cookies", "forest_bread"],
+	"item.apple_pie.text": {
+		"en": "Apple pie",
+		"sr-Latn": "Pita od jabuka",
+		"sr-Cyrl": "Пита од јабука"
+	},
+	"item.honey_cake.text": {
+		"en": "Honey cake",
+		"sr-Latn": "Medeni kolač",
+		"sr-Cyrl": "Медени колач"
+	},
+	"item.walnut_cookies.text": {
+		"en": "Walnut cookies",
+		"sr-Latn": "Orasnice",
+		"sr-Cyrl": "Ораснице"
+	},
+	"item.gingerbread_cookies.text": {
+		"en": "Gingerbread cookies",
+		"sr-Latn": "Medenjaci",
+		"sr-Cyrl": "Медењаци"
+	},
+	"item.forest_bread.text": {
+		"en": "Forest bread",
+		"sr-Latn": "Šumski hleb",
+		"sr-Cyrl": "Шумски хлеб"
+	},
+	"notifications": {
+		"code": {
+			"en": "Your password to continue: {sifra}",
+			"sr-Latn": "Šifra za nastavak: {sifra}",
+			"sr-Cyrl": "Шифра за наставак: {sifra}"
+		},
+		"till_full": {
+			"en": "The till is full!",
+			"sr-Latn": "Kasa je puna!",
+			"sr-Cyrl": "Каса је пуна!"
+		},
+		"new_recipe": {
+			"en": "New recipe: {item.{it}.text.en}!",
+			"sr-Latn": "Novi recept: {item.{it}.text.sr-Latn}!",
+			"sr-Cyrl": "Нови рецепт: {item.{it}.text.sr-Cyrl}!"
+		},
+		"no_gold": {
+			"en": "Not enough gold.",
+			"sr-Latn": "Nemaš dovoljno zlatnika.",
+			"sr-Cyrl": "Немаш довољно златника."
+		},
+		"pies_baked": {
+			"en": {
+				"singular": "You baked {n} pie!",
+				"plural": "You baked {n} pies!"
+			},
+			"sr-Latn": {
+				"singular": "Ispekla si {n} pitu!",
+				"plural_2_4": "Ispekla si {n} pite!",
+				"plural": "Ispekla si {n} pita!"
+			},
+			"sr-Cyrl": {
+				"singular": "Испекла си {n} питу!",
+				"plural_2_4": "Испекла си {n} пите!",
+				"plural": "Испекла си {n} пита!"
+			}
+		}
+	},
+	"dialog": {
+		"fairy_welcome": {
+			"en": "Welcome to \"The Bakery Under the Oak\"!",
+			"sr-Latn": "Dobrodošli u \"Pekaru pod hrastom\"!",
+			"sr-Cyrl": "Добродошли у \"Пекару под храстом\"!"
+		},
+		"fairy_serve": {
+			"en": "Here you go, fresh from the oven.",
+			"sr-Latn": "Izvoli, tek je izašlo iz rerne.",
+			"sr-Cyrl": "Изволи, тек је изашло из рерне."
+		},
+		"fairy_goodbye": {
+			"en": "Thank you, come again tomorrow!",
+			"sr-Latn": "Hvala, dođi opet sutra!",
+			"sr-Cyrl": "Хвала, дођи опет сутра!"
+		},
+		"fairy_sorry": {
+			"en": "Sorry, I don't know that recipe yet.",
+			"sr-Latn": "Žao mi je, još ne znam taj recept.",
+			"sr-Cyrl": "Жао ми је, још не знам тај рецепт."
+		},
+		"hedgehog_1": {
+			"en": "Good morning! Do you have apple pie today?",
+			"sr-Latn": "Dobro jutro! Da li danas imaš pitu od jabuka?",
+			"sr-Cyrl": "Добро јутро! Да ли данас имаш питу од јабука?"
+		},
+		"hedgehog_2": {
+			"en": "Mmm, it smells just like autumn in the forest!",
+			"sr-Latn": "Mmm, miriše baš kao jesen u šumi!",
+			"sr-Cyrl": "Ммм, мирише баш као јесен у шуми!"
+		},
+		"bear_1": {
+			"en": "I'd like something with lots of honey. Lots and lots of honey.",
+			"sr-Latn": "Ja bih nešto sa puno meda. Puno, puno meda.",
+			"sr-Cyrl": "Ја бих нешто са пуно меда. Пуно, пуно меда."
+		},
+		"bear_2": {
+			"en": "This is the best cake I've ever had!",
+			"sr-Latn": "Ovo je najbolji kolač koji sam ikad probao!",
+			"sr-Cyrl": "Ово је најбољи колач који сам икад пробао!"
+		},
+		"owl_1": {
+			"en": "Is my night bun ready?",
+			"sr-Latn": "Da li je moje noćno pecivo spremno?",
+			"sr-Cyrl": "Да ли је моје ноћно пециво спремно?"
+		},
+		"rabbit_1": {
+			"en": "Hurry, hurry! Give me anything with carrots!",
+			"sr-Latn": "Žurim, žurim! Daj mi bilo šta sa šargarepom!",
+			"sr-Cyrl": "Журим, журим! Дај ми било шта са шаргарепом!"
+		}
+	}
+}
