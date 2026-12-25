@@ -23,7 +23,8 @@ title: Вежбе
 - 2\. час (26.11.2026.) — Шифра за чување игре: бинарни и хексадекадни запис у пракси — дизајнирајте систем шифара за сопствену игру. Поставка: [mini-projekat-0-sifra.pdf]({{ '/vezbe/materijali/mini-projekat-0-sifra.pdf' | relative_url }})
 - 3\. час (03.12.2026.) — Текст и структурирани подаци: од ASCII-ја до JSON-а. Подсетник: [podsetnik-tekst.pdf]({{ '/vezbe/materijali/podsetnik-tekst.pdf' | relative_url }})
 - 4\. час (10.12.2026.) — Локализација игре: текст, кодирања и фонтови — припремите своју игру за три језика. Поставка: [mini-projekat-1-lokalizacija.pdf]({{ '/vezbe/materijali/mini-projekat-1-lokalizacija.pdf' | relative_url }})
-- 5\. час (17.12.2026.) — Боје у рачунару: од RGB-а до ANSI кода. ANSI сцена: нацртајте сцену из своје игре знаковима у боји. Подсетник: [podsetnik-boje.pdf]({{ '/vezbe/materijali/podsetnik-boje.pdf' | relative_url }}), поставка: [mini-projekat-2-ansi.pdf]({{ '/vezbe/materijali/mini-projekat-2-ansi.pdf' | relative_url }})
+- 5\. час (17.12.2026.) — Боје у рачунару: од RGB-а до ANSI кода. Подсетник: [podsetnik-boje.pdf]({{ '/vezbe/materijali/podsetnik-boje.pdf' | relative_url }})
+- 6\. час (24.12.2026.) — ANSI сцена: нацртајте сцену из своје игре знаковима у боји. Поставка: [mini-projekat-2-ansi.pdf]({{ '/vezbe/materijali/mini-projekat-2-ansi.pdf' | relative_url }})
 {:.lecture-list}
 
 ---
