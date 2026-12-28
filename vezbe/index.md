@@ -25,6 +25,7 @@ title: Вежбе
 - 4\. час (10.12.2026.) — Локализација игре: текст, кодирања и фонтови — припремите своју игру за три језика. Поставка: [mini-projekat-1-lokalizacija.pdf]({{ '/vezbe/materijali/mini-projekat-1-lokalizacija.pdf' | relative_url }})
 - 5\. час (17.12.2026.) — Боје у рачунару: од RGB-а до ANSI кода. Подсетник: [podsetnik-boje.pdf]({{ '/vezbe/materijali/podsetnik-boje.pdf' | relative_url }})
 - 6\. час (24.12.2026.) — ANSI сцена: нацртајте сцену из своје игре знаковима у боји. Поставка: [mini-projekat-2-ansi.pdf]({{ '/vezbe/materijali/mini-projekat-2-ansi.pdf' | relative_url }})
+- 7\. час (28.12.2026.) — Векторске и растерске слике: од SVG-а и трансформација до пиксела, палете и формата. Објекат од делова: покрените објекат из своје игре трансформацијама и претворите га у sprite sheet. Подсетник: [podsetnik-vektor-raster.pdf]({{ '/vezbe/materijali/podsetnik-vektor-raster.pdf' | relative_url }}), поставка: [mini-projekat-3-objekat.pdf]({{ '/vezbe/materijali/mini-projekat-3-objekat.pdf' | relative_url }})
 {:.lecture-list}
 
 ---
